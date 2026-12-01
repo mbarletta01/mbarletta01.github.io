@@ -1,0 +1,81 @@
+/* ===== VARIABLES: change these to restyle the whole site ===== */
+:root {
+  --bg: #111318;        /* page background */
+  --panel: #1b1e26;     /* card background */
+  --text: #e8e8ea;      /* main text */
+  --muted: #9a9cab;     /* secondary text */
+  --accent: #ffb347;    /* links, highlights */
+  --max-width: 1000px;  /* how wide the content gets */
+}
+
+/* ===== BASICS ===== */
+* { box-sizing: border-box; }   /* makes widths include padding (easier math) */
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Every section is centered and capped at --max-width */
+section, .site-header, footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+/* ===== HEADER / NAV ===== */
+.site-header {
+  display: flex;                    /* puts logo and nav side by side */
+  justify-content: space-between;   /* pushes them to opposite ends */
+  align-items: center;
+}
+.logo { font-weight: 700; color: var(--text); }
+nav a { margin-left: 1.25rem; color: var(--muted); }
+nav a:hover { color: var(--accent); }
+
+/* ===== HERO ===== */
+.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 0.25rem; }
+.hero p  { color: var(--muted); font-size: 1.15rem; max-width: 40ch; }
+
+/* ===== PROJECT GRID ===== */
+.grid {
+  display: grid;
+  /* as many columns as fit, each at least 260px wide */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  display: block;
+  background: var(--panel);
+  border-radius: 10px;
+  overflow: hidden;            /* keeps the image inside the rounded corners */
+  color: var(--text);
+  transition: transform 0.15s;
+}
+.card:hover { transform: translateY(-4px); text-decoration: none; }
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;        /* every thumbnail is the same shape */
+  object-fit: cover;           /* crops instead of stretching */
+  display: block;
+  background: #2a2e3a;         /* shows while image is missing */
+}
+.card h3, .card p, .card .tag { margin: 0.75rem 1rem; }
+.card p   { color: var(--muted); font-size: 0.95rem; }
+.card .tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+/* ===== FOOTER ===== */
+footer { color: var(--muted); font-size: 0.85rem; }
