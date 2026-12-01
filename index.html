@@ -1,80 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- The <head> holds info about the page, not visible content -->
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes it work on phones -->
-  <title>Michael | Game Designer</title> <!-- text shown in the browser tab -->
-  <link rel="stylesheet" href="assets/css/style.css"> <!-- connects your CSS file -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[YOUR NAME] | [YOUR TITLE]</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <!-- ===== TOP NAV BAR ===== -->
+  <!-- NAV -->
   <header class="site-header">
-    <a class="logo" href="index.html">Michael [Last Name]</a>
+    <a class="logo" href="index.html">[YOUR NAME]</a>
     <nav>
-      <a href="#projects">Projects</a> <!-- # links jump to the element with that id -->
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!-- ===== INTRO / HERO ===== -->
+  <!-- INTRO -->
   <section class="hero">
-    <h1>Hi, I'm Michael.</h1>
-    <p>Game designer and interactive exhibit developer. M.A. Game Design &amp; Development, American University.</p>
+    <h1>[HEADLINE, e.g. Hi, I'm ___.]</h1>
+    <p>[ONE OR TWO SENTENCES ABOUT WHAT YOU DO]</p>
   </section>
 
-  <!-- ===== PROJECT GRID ===== -->
-  <!-- Copy/paste one <a class="card"> block per project -->
+  <!-- PROJECTS: copy one <a class="card"> block per project -->
   <section id="projects">
     <h2>Projects</h2>
     <div class="grid">
 
-      <a class="card" href="projects/project-one.html">
-        <img src="assets/img/placeholder.png" alt="Screenshot of Project One">
-        <h3>Project One</h3>
-        <p>One-sentence pitch for the project.</p>
-        <span class="tag">Unity · 3D</span>
+      <a class="card" href="projects/[PROJECT-PAGE].html">
+        <img src="assets/img/[THUMBNAIL].png" alt="[IMAGE DESCRIPTION]">
+        <h3>[PROJECT TITLE]</h3>
+        <p>[ONE-SENTENCE PITCH]</p>
+        <span class="tag">[TOOLS · TYPE]</span>
       </a>
 
-      <a class="card" href="projects/project-two.html">
-        <img src="assets/img/placeholder.png" alt="Screenshot of Project Two">
-        <h3>Project Two</h3>
-        <p>One-sentence pitch for the project.</p>
-        <span class="tag">Board game</span>
+      <a class="card" href="projects/[PROJECT-PAGE].html">
+        <img src="assets/img/[THUMBNAIL].png" alt="[IMAGE DESCRIPTION]">
+        <h3>[PROJECT TITLE]</h3>
+        <p>[ONE-SENTENCE PITCH]</p>
+        <span class="tag">[TOOLS · TYPE]</span>
       </a>
 
-      <a class="card" href="projects/project-three.html">
-        <img src="assets/img/placeholder.png" alt="Screenshot of Project Three">
-        <h3>Project Three</h3>
-        <p>One-sentence pitch for the project.</p>
-        <span class="tag">VR · Film</span>
+      <a class="card" href="projects/[PROJECT-PAGE].html">
+        <img src="assets/img/[THUMBNAIL].png" alt="[IMAGE DESCRIPTION]">
+        <h3>[PROJECT TITLE]</h3>
+        <p>[ONE-SENTENCE PITCH]</p>
+        <span class="tag">[TOOLS · TYPE]</span>
       </a>
 
     </div>
   </section>
 
-  <!-- ===== ABOUT ===== -->
-  <section id="about">
-    <h2>About</h2>
-    <p>A short paragraph about you: what you make, what you care about, where you work.</p>
-    <p><a href="assets/resume.pdf">Download my résumé (PDF)</a></p>
+  <!-- WRITING: copy one <li> per post -->
+  <section id="writing">
+    <h2>Writing</h2>
+    <ul class="writing-list">
+      <li><a href="[POST URL]">[POST TITLE]</a><span>[WHERE IT WAS PUBLISHED]</span></li>
+      <li><a href="[POST URL]">[POST TITLE]</a><span>[WHERE IT WAS PUBLISHED]</span></li>
+    </ul>
   </section>
 
-  <!-- ===== CONTACT ===== -->
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <div class="about-grid">
+      <div>
+        <p>[BIO PARAGRAPH 1]</p>
+        <p>[BIO PARAGRAPH 2]</p>
+        <p><a class="button" href="assets/[RESUME-FILE].pdf">Download résumé (PDF)</a></p>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ul class="timeline">
+          <li><strong>[JOB TITLE]</strong><br>[ORGANIZATION] · [YEARS]</li>
+          <li><strong>[JOB TITLE]</strong><br>[ORGANIZATION] · [YEARS]</li>
+        </ul>
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li><strong>[DEGREE]</strong><br>[SCHOOL] · [YEAR]</li>
+          <li><strong>[DEGREE]</strong><br>[SCHOOL] · [YEAR]</li>
+        </ul>
+      </div>
+    </div>
+    <h3>Tools</h3>
+    <ul class="skills">
+      <li>[TOOL]</li><li>[TOOL]</li><li>[TOOL]</li><li>[TOOL]</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
   <section id="contact">
     <h2>Contact</h2>
     <p>
-      <a href="mailto:you@example.com">Email</a> ·
-      <a href="https://github.com/mbarletta01">GitHub</a> ·
-      <a href="https://itch.io">itch.io</a>
+      <a href="mailto:[EMAIL]">[EMAIL]</a> ·
+      <a href="[LINKEDIN URL]">LinkedIn</a> ·
+      <a href="https://github.com/[GITHUB USERNAME]">GitHub</a>
     </p>
   </section>
 
-  <footer>
-    <p>&copy; 2026 Michael [Last Name]</p>
-  </footer>
+  <footer><p>&copy; [YEAR] [YOUR NAME]</p></footer>
 
 </body>
 </html>
