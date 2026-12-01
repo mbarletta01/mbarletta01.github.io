@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[PROJECT TITLE] | [YOUR NAME]</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">[YOUR NAME]</a>
+    <nav>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#writing">Writing</a>
+      <a href="../index.html#about">About</a>
+    </nav>
+  </header>
+
+  <!-- HEADER -->
+  <section class="project-header">
+    <a class="back" href="../index.html#projects">&larr; All projects</a>
+    <span class="tag">[TOOLS · YEAR]</span>
+    <h1>[PROJECT TITLE]</h1>
+    <p class="pitch">[WHAT IT IS AND WHAT THE PLAYER DOES]</p>
+    <div class="facts">
+      <div><strong>Role</strong>[YOUR ROLE]</div>
+      <div><strong>Tools</strong>[TOOLS]</div>
+      <div><strong>Team</strong>[SOLO / TEAM SIZE]</div>
+      <div><strong>Timeline</strong>[DATES]</div>
+    </div>
+  </section>
+
+  <!-- PLAYABLE BUILD: put the Unity WebGL build folder inside /projects/ -->
+  <section>
+    <h2>Play it</h2>
+    <iframe class="media" src="[BUILD-FOLDER]/index.html" allowfullscreen></iframe>
+    <p><a href="[BUILD-FOLDER]/index.html">Open full screen &rarr;</a></p>
+  </section>
+
+  <!-- SLIDESHOW: one <img class="slide"> per image; alt text = caption -->
+  <section>
+    <h2>[SLIDESHOW HEADING, e.g. Renders]</h2>
+    <div class="slideshow">
+      <img class="slide" src="../assets/img/[IMAGE-1].png" alt="[CAPTION 1]">
+      <img class="slide" src="../assets/img/[IMAGE-2].png" alt="[CAPTION 2]">
+      <img class="slide" src="../assets/img/[IMAGE-3].png" alt="[CAPTION 3]">
+      <button class="prev" aria-label="Previous">&lsaquo;</button>
+      <button class="next" aria-label="Next">&rsaquo;</button>
+      <p class="caption"></p>
+    </div>
+  </section>
+
+  <!-- VIDEO: use ONE option, delete the other -->
+  <section>
+    <h2>Gameplay</h2>
+    <!-- Option A: short mp4 in /assets/video/ -->
+    <video class="media" src="../assets/video/[CLIP].mp4" autoplay muted loop playsinline controls></video>
+    <!-- Option B: YouTube -->
+    <iframe class="media" src="https://www.youtube.com/embed/[VIDEO-ID]" allowfullscreen></iframe>
+  </section>
+
+  <!-- WRITE-UP -->
+  <section>
+    <h2>Design notes</h2>
+    <p><strong>The goal:</strong> [WHAT YOU WANTED THE PLAYER TO FEEL OR UNDERSTAND]</p>
+    <p><strong>My part:</strong> [WHAT YOU PERSONALLY BUILT OR DESIGNED]</p>
+    <p><strong>A problem I solved:</strong> [ONE SPECIFIC CHALLENGE AND HOW YOU HANDLED IT]</p>
+  </section>
+
+  <footer><p>&copy; [YEAR] [YOUR NAME]</p></footer>
+
+  <script src="../assets/js/slideshow.js"></script>
+</body>
+</html>
