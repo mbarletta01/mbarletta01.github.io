@@ -1,16 +1,14 @@
-/* ===== VARIABLES: change these to restyle the whole site ===== */
+/* Change these to restyle the whole site */
 :root {
-  --bg: #111318;        /* page background */
-  --panel: #1b1e26;     /* card background */
-  --text: #e8e8ea;      /* main text */
-  --muted: #9a9cab;     /* secondary text */
-  --accent: #ffb347;    /* links, highlights */
-  --max-width: 1000px;  /* how wide the content gets */
+  --bg: #111318;
+  --panel: #1b1e26;
+  --text: #e8e8ea;
+  --muted: #9a9cab;
+  --accent: #ffb347;
+  --max-width: 1000px;
 }
 
-/* ===== BASICS ===== */
-* { box-sizing: border-box; }   /* makes widths include padding (easier math) */
-
+* { box-sizing: border-box; }
 body {
   margin: 0;
   background: var(--bg);
@@ -18,64 +16,80 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.6;
 }
-
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* Every section is centered and capped at --max-width */
 section, .site-header, footer {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 2rem 1.25rem;
 }
+h3 { margin-top: 1.5rem; }
 
-/* ===== HEADER / NAV ===== */
-.site-header {
-  display: flex;                    /* puts logo and nav side by side */
-  justify-content: space-between;   /* pushes them to opposite ends */
-  align-items: center;
-}
+/* Nav */
+.site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
 .logo { font-weight: 700; color: var(--text); }
 nav a { margin-left: 1.25rem; color: var(--muted); }
+nav a:first-child { margin-left: 0; }
 nav a:hover { color: var(--accent); }
 
-/* ===== HERO ===== */
+/* Intro */
 .hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 0.25rem; }
-.hero p  { color: var(--muted); font-size: 1.15rem; max-width: 40ch; }
+.hero p { color: var(--muted); font-size: 1.15rem; max-width: 45ch; }
 
-/* ===== PROJECT GRID ===== */
-.grid {
-  display: grid;
-  /* as many columns as fit, each at least 260px wide */
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1.25rem;
-}
-
-.card {
-  display: block;
-  background: var(--panel);
-  border-radius: 10px;
-  overflow: hidden;            /* keeps the image inside the rounded corners */
-  color: var(--text);
-  transition: transform 0.15s;
-}
+/* Project grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; }
+.card { display: block; background: var(--panel); border-radius: 10px; overflow: hidden; color: var(--text); transition: transform 0.15s; }
 .card:hover { transform: translateY(-4px); text-decoration: none; }
-
-.card img {
-  width: 100%;
-  aspect-ratio: 16 / 9;        /* every thumbnail is the same shape */
-  object-fit: cover;           /* crops instead of stretching */
-  display: block;
-  background: #2a2e3a;         /* shows while image is missing */
-}
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #2a2e3a; color: transparent; }
 .card h3, .card p, .card .tag { margin: 0.75rem 1rem; }
-.card p   { color: var(--muted); font-size: 0.95rem; }
-.card .tag {
-  display: inline-block;
-  font-size: 0.8rem;
-  color: var(--accent);
-  margin-bottom: 1rem;
+.card p { color: var(--muted); font-size: 0.95rem; }
+.card .tag { display: inline-block; font-size: 0.8rem; color: var(--accent); margin-bottom: 1rem; }
+
+/* Writing list */
+.writing-list { list-style: none; padding: 0; margin: 0; }
+.writing-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid #2a2e3a; }
+.writing-list span { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; }
+.about-grid h3:first-child { margin-top: 0; }
+.timeline { list-style: none; padding: 0; margin: 0; }
+.timeline li { margin-bottom: 0.9rem; color: var(--muted); font-size: 0.95rem; }
+.timeline strong { color: var(--text); }
+.skills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skills li { background: var(--panel); padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.9rem; }
+.button { display: inline-block; border: 1px solid var(--accent); padding: 0.5rem 1rem; border-radius: 6px; }
+.button:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+
+@media (max-width: 700px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .writing-list li { flex-direction: column; gap: 0.1rem; }
 }
 
-/* ===== FOOTER ===== */
 footer { color: var(--muted); font-size: 0.85rem; }
+
+/* ===== Project pages ===== */
+.back { display: block; margin-bottom: 1rem; color: var(--muted); }
+.project-header .tag { color: var(--accent); font-size: 0.9rem; }
+.project-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.25rem 0; }
+.project-header .pitch { color: var(--muted); font-size: 1.15rem; max-width: 55ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 1.5rem; }
+.facts div { font-size: 0.95rem; }
+.facts strong { display: block; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.media { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; background: #000; display: block; }
+
+/* Slideshow */
+.slideshow { position: relative; }
+.slideshow .slide { display: none; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; border-radius: 10px; }
+.slideshow .slide.active { display: block; }
+.slideshow .prev, .slideshow .next {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(0,0,0,0.55); color: #fff; border: 0; font-size: 1.5rem;
+  width: 2.75rem; height: 2.75rem; border-radius: 50%; cursor: pointer;
+}
+.slideshow .prev { left: 0.75rem; }
+.slideshow .next { right: 0.75rem; }
+.slideshow .prev:hover, .slideshow .next:hover { background: var(--accent); color: var(--bg); }
+.slideshow .caption { color: var(--muted); font-size: 0.9rem; text-align: center; margin-top: 0.5rem; }
